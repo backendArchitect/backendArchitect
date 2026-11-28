@@ -14,14 +14,29 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 
 ### 🌍 Open Source Contributions
 
+<p>
+  <a href="https://github.com/oras-project/oras/pulls?q=is%3Apr+author%3AbackendArchitect" title="oras (CNCF) · 1 merged"><img src="https://github.com/oras-project.png?size=80" width="44" height="44" alt="oras" /></a>&nbsp;
+  <a href="https://github.com/vimeo/psalm/pulls?q=is%3Apr+author%3AbackendArchitect" title="psalm · 1 merged"><img src="https://github.com/vimeo.png?size=80" width="44" height="44" alt="psalm" /></a>&nbsp;
+  <a href="https://github.com/CurvineIO/curvine/pulls?q=is%3Apr+author%3AbackendArchitect" title="curvine · 1 merged, 1 in review"><img src="https://github.com/CurvineIO.png?size=80" width="44" height="44" alt="curvine" /></a>&nbsp;
+  <a href="https://github.com/tinygo-org/tinygo/pulls?q=is%3Apr+author%3AbackendArchitect" title="tinygo · in review"><img src="https://github.com/tinygo-org.png?size=80" width="44" height="44" alt="tinygo" /></a>&nbsp;
+  <a href="https://github.com/uptrace/bun/pulls?q=is%3Apr+author%3AbackendArchitect" title="bun · queued"><img src="https://github.com/uptrace.png?size=80" width="44" height="44" alt="bun" /></a>
+</p>
+
+<details>
+<summary><b>3 merged · 3 in review</b> across oras (CNCF), psalm, curvine, tinygo and bun. Click for details.</summary>
+
 | Project | What I did | Status |
 |---|---|---|
 | [**oras-project/oras**](https://github.com/oras-project/oras) <sub>CNCF · Go</sub> | [Key the auth cache by target registry and config when `-u`/`-p` are passed](https://github.com/oras-project/oras/pull/2397) | ✅ Merged |
-| [**vimeo/psalm**](https://github.com/vimeo/psalm) <sub>PHP static analysis</sub> | [Check callback parameters of `array_walk()` / `array_walk_recursive()`](https://github.com/vimeo/psalm/pull/15167) | ✅ Merged |
+| [**vimeo/psalm**](https://github.com/vimeo/psalm) <sub>PHP</sub> | [Check callback parameters of `array_walk()` / `array_walk_recursive()`](https://github.com/vimeo/psalm/pull/15167) | ✅ Merged |
 | [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>Go · Rust</sub> | [Unit tests for the Kubernetes CSI driver config](https://github.com/CurvineIO/curvine/pull/2613) | ✅ Merged |
-| [**tinygo-org/tinygo**](https://github.com/tinygo-org/tinygo) <sub>Go compiler</sub> | [Read console input on `cortex-m-qemu` and `riscv-qemu`](https://github.com/tinygo-org/tinygo/pull/6671) | 🔄 In review |
-| [**uptrace/bun**](https://github.com/uptrace/bun) <sub>Go ORM</sub> | [Raise the minimum Go version to 1.25](https://github.com/uptrace/bun/pull/1486) | 🔄 Queued for after v1.4.0 |
-| [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) | [Pin `format_size` / `format_epoch_ms_local` boundaries in the CLI](https://github.com/CurvineIO/curvine/pull/2615) | 🔄 In review |
+| [**tinygo-org/tinygo**](https://github.com/tinygo-org/tinygo) <sub>Go</sub> | [Read console input on `cortex-m-qemu` and `riscv-qemu`](https://github.com/tinygo-org/tinygo/pull/6671) | 🔄 In review |
+| [**uptrace/bun**](https://github.com/uptrace/bun) <sub>Go</sub> | [Raise the minimum Go version to 1.25](https://github.com/uptrace/bun/pull/1486) | 🔄 Queued |
+| [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>Rust</sub> | [Pin `format_size` / `format_epoch_ms_local` boundaries in the CLI](https://github.com/CurvineIO/curvine/pull/2615) | 🔄 In review |
+
+<sub>All my open-source PRs: <a href="https://github.com/search?q=author%3AbackendArchitect+is%3Apr+is%3Apublic+-user%3AbackendArchitect&type=pullrequests">GitHub search</a></sub>
+
+</details>
 
 ### 🛠️ Featured Projects
 
