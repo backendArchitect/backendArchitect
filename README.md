@@ -1,66 +1,85 @@
-<h1 align="center">Hi 👋, I'm Vatsal.</h1>
-<h3 align="center">Backend & Data Engineer from India 🇮🇳</h3>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=backendArchitect&label=Profile%20views&color=0e75b6&style=flat" alt="backendArchitect" /> </p>
+<h1 align="center">Hi 👋, I'm Vatsal</h1>
+<h3 align="center">Backend & Data Engineer · Go · PostgreSQL · Payments · Open Source</h3>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=backendArchitect&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://vatsalchauhan.vercel.app/"><img src="https://img.shields.io/badge/site-vatsalchauhan.vercel.app-0e75b6?style=flat" alt="website" /></a>
+  <a href="https://www.linkedin.com/in/vatsal-ch4uh4n/"><img src="https://img.shields.io/badge/LinkedIn-vatsal--ch4uh4n-0a66c2?style=flat&logo=linkedin" alt="LinkedIn" /></a>
+</p>
+
 <hr/>
-I'm a backend/data engineer building and scaling systems for US-based clients at Kingbee. My day-to-day lives somewhere between PostgreSQL queries, Firebase backends, Go services, and the kind of debugging that ends in journalctl, lm_sensors, or a systemd unit file. I care a lot about clean schemas, observable systems, and pipelines that don't surprise you at 2 AM.
-When I'm not shipping, I'm tinkering on Arch Linux + KDE Plasma — udev rules, TLP configs, fan curves, font stacks, the works. I'm also into PC hardware, gaming, and follow Indian markets closely (with a soft spot for the renewable energy sector). I believe the best engineers stay curious across the stack — from electrons on a motherboard to migrations across a billion rows. </br>
 
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=backendArchitect&row=2&column=3&margin-w=15&margin-h=15&no-frame=true&theme=algolia" alt="backendArchitect" /></a> </p>
+I'm a backend/data engineer at **[Kingbee](https://github.com/kingbee-vans)**, building and scaling systems for US-based clients. Most of my week goes into Go microservices, PostgreSQL schemas and migrations, and payment plumbing: Stripe integrations, idempotent charges and refunds, and ERP sync jobs on Kubernetes cron. I care about clean schemas, observable systems, and pipelines that don't surprise you at 2 AM.
 
-<hr/>
+When I'm not shipping, I'm contributing to open source or tinkering on Arch Linux + KDE Plasma (udev rules, TLP configs, fan curves, the works). I'm into PC hardware and gaming, and I follow Indian markets closely, with a soft spot for renewable energy.
 
-- 🔭🔭 I'm currently working on **data pipelines, Firebase + PostgreSQL backends, and Go services**
-  
-- 🌱 I'm currently learning data engineering at **scale, system internals, and distributed tracing**
+### 🌍 Open Source Contributions
 
-- 👯 I’m looking to collaborate on **Go / Python / data engineering projects**
+| Project | What I did | Status |
+|---|---|---|
+| [**oras-project/oras**](https://github.com/oras-project/oras) <sub>CNCF · Go</sub> | [Key the auth cache by target registry and config when `-u`/`-p` are passed](https://github.com/oras-project/oras/pull/2397) | ✅ Merged |
+| [**vimeo/psalm**](https://github.com/vimeo/psalm) <sub>PHP static analysis</sub> | [Check callback parameters of `array_walk()` / `array_walk_recursive()`](https://github.com/vimeo/psalm/pull/15167) | ✅ Merged |
+| [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>Go · Rust</sub> | [Unit tests for the Kubernetes CSI driver config](https://github.com/CurvineIO/curvine/pull/2613) | ✅ Merged |
+| [**tinygo-org/tinygo**](https://github.com/tinygo-org/tinygo) <sub>Go compiler</sub> | [Read console input on `cortex-m-qemu` and `riscv-qemu`](https://github.com/tinygo-org/tinygo/pull/6671) | 🔄 In review |
+| [**uptrace/bun**](https://github.com/uptrace/bun) <sub>Go ORM</sub> | [Raise the minimum Go version to 1.25](https://github.com/uptrace/bun/pull/1486) | 🔄 Queued for after v1.4.0 |
+| [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) | [Pin `format_size` / `format_epoch_ms_local` boundaries in the CLI](https://github.com/CurvineIO/curvine/pull/2615) | 🔄 In review |
 
-- 👨‍💻 Some of my projects are available at [https://github.com/backendArchitect/](https://github.com/backendArchitect/)
+### 🛠️ Featured Projects
 
-- 📝 I regularly write articles on [https://vatsalchauhan.medium.com/](https://vatsalchauhan.medium.com/)
+<p align="center">
+  <a href="https://github.com/backendArchitect/argus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=backendArchitect&repo=argus&theme=algolia&hide_border=true" alt="argus" /></a>
+  <a href="https://github.com/backendArchitect/gospect-mcp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=backendArchitect&repo=gospect-mcp&theme=algolia&hide_border=true" alt="gospect-mcp" /></a>
+</p>
 
-- :izakaya_lantern: My Reddit Account Link [https://www.reddit.com/user/R-Z0R0/](https://www.reddit.com/user/R-Z0R0/)
+- **[argus](https://github.com/backendArchitect/argus)**: a Kubernetes incident-diagnosis MCP server. Ask "why is checkout-api broken?" and get a ranked list of causes, each citing its evidence.
+- **[gospect-mcp](https://github.com/backendArchitect/gospect-mcp)**: a report-first Go code scanner exposed over MCP. It finds real bugs, dead code, stale docs and outdated APIs, and never edits your code until you ask.
+- **[cronreadable](https://github.com/backendArchitect/cronreadable)** · **[golang-web-state-detector](https://github.com/backendArchitect/golang-web-state-detector)** · **[go-boilerplate](https://github.com/backendArchitect/go-boilerplate)**: smaller Go tools and libraries.
 
-- ⚡ Fun fact **Anime-addict, EDM lover, Binge Watcher, Foodie, Arch user (btw)**
+### ⚡ Right Now
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cockroachlabs.com/product/cockroachdb/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/cockroachdb.svg" alt="cockroachdb" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://svelte.dev" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+- 🔭 Working on **payment and billing microservices in Go, PostgreSQL backends, and data pipelines**
+- 🤖 Building **MCP servers and AI tooling** for infrastructure and code analysis
+- 🌱 Learning **data engineering at scale, system internals, and distributed tracing**
+- 👯 Open to collaborating on **Go / Rust / data engineering / cloud-native (CNCF) projects**
+- 📝 Writing on [Medium](https://vatsalchauhan.medium.com/)
+- 🎌 Fun fact: **anime addict, EDM lover, binge watcher, foodie, Arch user (btw)**
 
-<h2 align="center"> Medium Recent Post's: </h3>
+### 🧰 Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=go,rust,python,php,nodejs,postgres,mysql,sqlite,mongodb,redis,firebase,docker,kubernetes,grafana,nginx,linux,arch,git,postman,vue,nuxtjs,svelte&perline=12" alt="skills" />
+</p>
+
+### 📊 Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=backendArchitect&theme=algolia&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=backendArchitect&row=1&column=6&margin-w=15&margin-h=15&no-frame=true&theme=algolia" alt="trophies" /></a>
+</p>
+
+<p align="center">
+  <a href="https://app.daily.dev/vatslchauhan"><img src="https://api.daily.dev/devcards/v2/wqMFRMf2ZIbwtKS3A51iL.png?r=r8i&type=wide" width="498" alt="Vatsal Chauhan's Dev Card"/></a>
+</p>
+
+### ✍️ Recent Medium Posts
 
 [![Vatsal Chauhan Medium](https://github-readme-medium.vercel.app/?username=vatsalchauhan)](https://medium.com/@vatsalchauhan)
 
+### 🤝 Connect
 
-<hr/>
-
-### Activity Stats:
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=backendArchitect&" alt="backendArchitect" /> 
-
-</p>
-
-<a href="https://app.daily.dev/vatslchauhan"><img src="https://api.daily.dev/devcards/v2/wqMFRMf2ZIbwtKS3A51iL.png?r=r8i&type=wide" width="498" alt="Vatsal Chauhan's Dev Card"/></a>
-
-<br/>
-<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=backendArchitect&show_icons=true&locale=en" alt="backendArchitect" /></p> -->
-
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/vatsal-ch4uh4n/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vatsal-ch4uh4n/" height="30" width="40" /></a>
-<a href="https://www.instagram.com/vatslchauhan/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/vatslchauhan/" height="30" width="40" /></a>
-<a href="https://medium.com/@vatsalchauhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@vatsalchauhan" height="30" width="40" /></a>
-<a href="https://www.youtube.com/channel/UCWd39JU_bspD4-qurEQYERg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/channel/UCWd39JU_bspD4-qurEQYERg" height="30" width="40" /></a>
-<a href="https://www.reddit.com/user/R-Z0R0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/reddit.svg" alt="https://www.reddit.com/user/R-Z0R0" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/vatsal-ch4uh4n/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://medium.com/@vatsalchauhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium" height="30" width="40" /></a>
+<a href="https://www.instagram.com/vatslchauhan/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
+<a href="https://www.youtube.com/channel/UCWd39JU_bspD4-qurEQYERg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a>
+<a href="https://www.reddit.com/user/R-Z0R0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/reddit.svg" alt="Reddit" height="30" width="40" /></a>
 </p>
 
-<hr>
-
-[![Vatsal's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=backendArchitect&bg_color=fffff0&color=708090&line=24292e&point=24292e&area=true&hide_border=true)](https://github.com/backendArchitect/github-readme-activity-graph)
-
-<hr>
-
-<h3>
-Laugh A Little
-</h3>
+<details>
+<summary>😄 Laugh a little</summary>
 
 ![Jokes Card](https://readme-jokes.vercel.app/api)
+
+</details>
