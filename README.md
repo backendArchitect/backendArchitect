@@ -30,6 +30,7 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
   <a href="https://github.com/backendArchitect/gospect-mcp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=backendArchitect&repo=gospect-mcp&theme=algolia&hide_border=true" alt="gospect-mcp" /></a>
 </p>
 
+- **minions** <sub>Go · Claude Code · Jira · GitHub</sub>: turns a Jira ticket into draft pull requests. Move a ticket to *In Progress* and a minion reads it. If anything is unclear it asks the reporter on the ticket; otherwise it writes the code in every repo the ticket touches, reviews its own work in a fresh context, and opens draft PRs linked back on the ticket. It's a small, self-hosted Go service with no database and no UI, sandboxed, and it never merges anything.
 - **[argus](https://github.com/backendArchitect/argus)**: a Kubernetes incident-diagnosis MCP server. Ask "why is checkout-api broken?" and get a ranked list of causes, each citing its evidence.
 - **[gospect-mcp](https://github.com/backendArchitect/gospect-mcp)**: a report-first Go code scanner exposed over MCP. It finds real bugs, dead code, stale docs and outdated APIs, and never edits your code until you ask.
 - **[cronreadable](https://github.com/backendArchitect/cronreadable)** · **[golang-web-state-detector](https://github.com/backendArchitect/golang-web-state-detector)** · **[go-boilerplate](https://github.com/backendArchitect/go-boilerplate)**: smaller Go tools and libraries.
@@ -37,7 +38,7 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 ### ⚡ Right Now
 
 - 🔭 Working on **payment and billing microservices in Go, PostgreSQL backends, and data pipelines**
-- 🤖 Building **MCP servers and AI tooling** for infrastructure and code analysis
+- 🤖 Building **AI dev tooling**: **minions** (Jira → draft PRs) and MCP servers for infrastructure and code analysis
 - 🌱 Learning **data engineering at scale, system internals, and distributed tracing**
 - 👯 Open to collaborating on **Go / Rust / data engineering / cloud-native (CNCF) projects**
 - 📝 Writing on [Medium](https://vatsalchauhan.medium.com/)
