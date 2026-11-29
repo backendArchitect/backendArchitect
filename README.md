@@ -15,24 +15,29 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 ### 🌍 Open Source Contributions
 
 <p>
+  <a href="https://github.com/kubevela/kubevela/pulls?q=is%3Apr+author%3AbackendArchitect" title="kubevela (CNCF) · 1 merged"><img src="https://github.com/kubevela.png?size=80" width="44" height="44" alt="kubevela" /></a>&nbsp;
   <a href="https://github.com/oras-project/oras/pulls?q=is%3Apr+author%3AbackendArchitect" title="oras (CNCF) · 1 merged"><img src="https://github.com/oras-project.png?size=80" width="44" height="44" alt="oras" /></a>&nbsp;
-  <a href="https://github.com/vimeo/psalm/pulls?q=is%3Apr+author%3AbackendArchitect" title="psalm · 1 merged"><img src="https://github.com/vimeo.png?size=80" width="44" height="44" alt="psalm" /></a>&nbsp;
-  <a href="https://github.com/CurvineIO/curvine/pulls?q=is%3Apr+author%3AbackendArchitect" title="curvine · 1 merged, 1 in review"><img src="https://github.com/CurvineIO.png?size=80" width="44" height="44" alt="curvine" /></a>&nbsp;
-  <a href="https://github.com/tinygo-org/tinygo/pulls?q=is%3Apr+author%3AbackendArchitect" title="tinygo · in review"><img src="https://github.com/tinygo-org.png?size=80" width="44" height="44" alt="tinygo" /></a>&nbsp;
+  <a href="https://github.com/CurvineIO/curvine/pulls?q=is%3Apr+author%3AbackendArchitect" title="curvine (CNCF Sandbox) · 1 merged, 1 in review"><img src="https://github.com/CurvineIO.png?size=80" width="44" height="44" alt="curvine" /></a>&nbsp;
+  <a href="https://github.com/tinygo-org/tinygo/pulls?q=is%3Apr+author%3AbackendArchitect" title="tinygo · 1 merged"><img src="https://github.com/tinygo-org.png?size=80" width="44" height="44" alt="tinygo" /></a>&nbsp;
+  <a href="https://github.com/vimeo/psalm/pulls?q=is%3Apr+author%3AbackendArchitect" title="psalm · 1 merged, 1 in review"><img src="https://github.com/vimeo.png?size=80" width="44" height="44" alt="psalm" /></a>&nbsp;
+  <a href="https://github.com/version-fox/vfox/pulls?q=is%3Apr+author%3AbackendArchitect" title="vfox · 1 in review"><img src="https://github.com/version-fox.png?size=80" width="44" height="44" alt="vfox" /></a>&nbsp;
   <a href="https://github.com/uptrace/bun/pulls?q=is%3Apr+author%3AbackendArchitect" title="bun · queued"><img src="https://github.com/uptrace.png?size=80" width="44" height="44" alt="bun" /></a>
 </p>
 
 <details>
-<summary><b>3 merged · 3 in review</b> across oras (CNCF), psalm, curvine, tinygo and bun. Click for details.</summary>
+<summary><b>5 merged · 4 in review</b> across kubevela (CNCF), oras (CNCF), curvine (CNCF Sandbox), tinygo, psalm, vfox and bun. Click for details.</summary>
 
 | Project | What I did | Status |
 |---|---|---|
+| [**kubevela/kubevela**](https://github.com/kubevela/kubevela) <sub>CNCF · Go</sub> | [Keep the config template description from `ParseTemplate`](https://github.com/kubevela/kubevela/pull/7760) | ✅ Merged |
 | [**oras-project/oras**](https://github.com/oras-project/oras) <sub>CNCF · Go</sub> | [Key the auth cache by target registry and config when `-u`/`-p` are passed](https://github.com/oras-project/oras/pull/2397) | ✅ Merged |
+| [**tinygo-org/tinygo**](https://github.com/tinygo-org/tinygo) <sub>Go</sub> | [Read console input on `cortex-m-qemu` and `riscv-qemu`](https://github.com/tinygo-org/tinygo/pull/6671) | ✅ Merged |
 | [**vimeo/psalm**](https://github.com/vimeo/psalm) <sub>PHP</sub> | [Check callback parameters of `array_walk()` / `array_walk_recursive()`](https://github.com/vimeo/psalm/pull/15167) | ✅ Merged |
-| [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>Go · Rust</sub> | [Unit tests for the Kubernetes CSI driver config](https://github.com/CurvineIO/curvine/pull/2613) | ✅ Merged |
-| [**tinygo-org/tinygo**](https://github.com/tinygo-org/tinygo) <sub>Go</sub> | [Read console input on `cortex-m-qemu` and `riscv-qemu`](https://github.com/tinygo-org/tinygo/pull/6671) | 🔄 In review |
-| [**uptrace/bun**](https://github.com/uptrace/bun) <sub>Go</sub> | [Raise the minimum Go version to 1.25](https://github.com/uptrace/bun/pull/1486) | 🔄 Queued |
+| [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>CNCF Sandbox · Go</sub> | [Unit tests for the Kubernetes CSI driver config](https://github.com/CurvineIO/curvine/pull/2613) | ✅ Merged |
+| [**vimeo/psalm**](https://github.com/vimeo/psalm) <sub>PHP</sub> | [Read the arguments of named function calls by parameter name](https://github.com/vimeo/psalm/pull/15240) | 🔄 In review |
+| [**version-fox/vfox**](https://github.com/version-fox/vfox) <sub>Go</sub> | [Resolve `env --json` versions like `env -s`](https://github.com/version-fox/vfox/pull/847) | 🔄 In review |
 | [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>Rust</sub> | [Pin `format_size` / `format_epoch_ms_local` boundaries in the CLI](https://github.com/CurvineIO/curvine/pull/2615) | 🔄 In review |
+| [**uptrace/bun**](https://github.com/uptrace/bun) <sub>Go</sub> | [Raise the minimum Go version to 1.25](https://github.com/uptrace/bun/pull/1486) | 🔄 Queued |
 
 <sub>All my open-source PRs: <a href="https://github.com/search?q=author%3AbackendArchitect+is%3Apr+is%3Apublic+-user%3AbackendArchitect&type=pullrequests">GitHub search</a></sub>
 
