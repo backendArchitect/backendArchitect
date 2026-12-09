@@ -22,16 +22,16 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
   <a href="https://github.com/apache/datafusion-comet/pulls?q=is%3Apr+author%3AbackendArchitect" title="Apache DataFusion Comet · 1 in review"><img src="https://github.com/apache.png?size=80" width="44" height="44" alt="Apache DataFusion Comet" /></a>&nbsp;
   <a href="https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+author%3AbackendArchitect" title="podman · 1 in review"><img src="https://github.com/podman-container-tools.png?size=80" width="44" height="44" alt="podman" /></a>&nbsp;
   <a href="https://github.com/leptos-rs/leptos/pulls?q=is%3Apr+author%3AbackendArchitect" title="leptos · 1 merged"><img src="https://github.com/leptos-rs.png?size=80" width="44" height="44" alt="leptos" /></a>&nbsp;
+  <a href="https://github.com/parallaxsecond/rust-cryptoki/pulls?q=is%3Apr+author%3AbackendArchitect" title="rust-cryptoki (PKCS#11) · 2 merged"><img src="https://github.com/parallaxsecond.png?size=80" width="44" height="44" alt="rust-cryptoki" /></a>&nbsp;
   <a href="https://github.com/tinygo-org/tinygo/pulls?q=is%3Apr+author%3AbackendArchitect" title="tinygo · 1 merged"><img src="https://github.com/tinygo-org.png?size=80" width="44" height="44" alt="tinygo" /></a>&nbsp;
   <a href="https://github.com/version-fox/vfox/pulls?q=is%3Apr+author%3AbackendArchitect" title="vfox · 3 merged"><img src="https://github.com/version-fox.png?size=80" width="44" height="44" alt="vfox" /></a>&nbsp;
   <a href="https://github.com/vimeo/psalm/pulls?q=is%3Apr+author%3AbackendArchitect" title="psalm · 2 merged"><img src="https://github.com/vimeo.png?size=80" width="44" height="44" alt="psalm" /></a>&nbsp;
   <a href="https://github.com/eugenioenko/ttt/pulls?q=is%3Apr+author%3AbackendArchitect" title="ttt · 1 merged"><img src="https://github.com/eugenioenko.png?size=80" width="44" height="44" alt="ttt" /></a>&nbsp;
-  <a href="https://github.com/dolthub/go-mysql-server/pulls?q=is%3Apr+author%3AbackendArchitect" title="go-mysql-server (Dolt) · 1 in review"><img src="https://github.com/dolthub.png?size=80" width="44" height="44" alt="go-mysql-server" /></a>&nbsp;
   <a href="https://github.com/uptrace/bun/pulls?q=is%3Apr+author%3AbackendArchitect" title="bun · 2 in review"><img src="https://github.com/uptrace.png?size=80" width="44" height="44" alt="bun" /></a>
 </p>
 
 <details>
-<summary><b>15 merged · 6 in review</b> across 13 projects, including kubevela, oras, curvine and openchoreo (CNCF), Apache DataFusion Comet, Podman and Leptos. Click for details.</summary>
+<summary><b>17 merged · 5 in review</b> across 13 projects, including kubevela, oras, curvine and openchoreo (CNCF), Apache DataFusion Comet, Podman and Leptos. Click for details.</summary>
 
 | Project | What I did | Status |
 |---|---|---|
@@ -39,10 +39,12 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 | [**oras-project/oras**](https://github.com/oras-project/oras) <sub>CNCF · Go</sub> | [Key the auth cache by target registry and config when `-u`/`-p` are passed](https://github.com/oras-project/oras/pull/2397) | ✅ Merged |
 | [**openchoreo/openchoreo**](https://github.com/openchoreo/openchoreo) <sub>CNCF Sandbox · Go</sub> | [Require DNS-1123 label trait instance names in the API](https://github.com/openchoreo/openchoreo/pull/5674) | ✅ Merged |
 | [**openchoreo/backstage-plugins**](https://github.com/openchoreo/backstage-plugins) <sub>CNCF Sandbox · TypeScript</sub> | [Show the API's error message when saving component config fails](https://github.com/openchoreo/backstage-plugins/pull/960) | ✅ Merged |
-| [**OpenChoreo docs**](https://github.com/openriti-platform/openriti-platform.github.io) <sub>CNCF Sandbox · docs</sub> | [Document that trait instance names must be DNS labels](https://github.com/openriti-platform/openriti-platform.github.io/pull/1022) | ✅ Merged |
+| [**OpenChoreo docs**](https://github.com/openriti-platform/website) <sub>CNCF Sandbox · docs</sub> | [Document that trait instance names must be DNS labels](https://github.com/openriti-platform/website/pull/1022) | ✅ Merged |
 | [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>CNCF Sandbox · Go</sub> | [Unit tests for the Kubernetes CSI driver config](https://github.com/CurvineIO/curvine/pull/2613) | ✅ Merged |
 | [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>CNCF Sandbox · Rust</sub> | [Pin `format_size` / `format_epoch_ms_local` boundaries in the CLI](https://github.com/CurvineIO/curvine/pull/2615) | ✅ Merged |
 | [**leptos-rs/leptos**](https://github.com/leptos-rs/leptos) <sub>Rust · 21k★</sub> | [Track ancestor writes in the stores' `iter_unkeyed`](https://github.com/leptos-rs/leptos/pull/5056) | ✅ Merged |
+| [**parallaxsecond/rust-cryptoki**](https://github.com/parallaxsecond/rust-cryptoki) <sub>Rust · PKCS#11</sub> | [Derive `Hash` for `MechanismType`](https://github.com/parallaxsecond/rust-cryptoki/pull/391) | ✅ Merged |
+| [**parallaxsecond/rust-cryptoki**](https://github.com/parallaxsecond/rust-cryptoki) <sub>Rust · docs</sub> | [Short `Session` links in the `MechanismInfo` docs](https://github.com/parallaxsecond/rust-cryptoki/pull/390) | ✅ Merged |
 | [**tinygo-org/tinygo**](https://github.com/tinygo-org/tinygo) <sub>Go</sub> | [Read console input on `cortex-m-qemu` and `riscv-qemu`](https://github.com/tinygo-org/tinygo/pull/6671) | ✅ Merged |
 | [**version-fox/vfox**](https://github.com/version-fox/vfox) <sub>Go</sub> | [`vfox current` names a configured but uninstalled version, and gains `--json`](https://github.com/version-fox/vfox/pull/850) | ✅ Merged |
 | [**version-fox/vfox**](https://github.com/version-fox/vfox) <sub>Go</sub> | [Resolve `env --json` versions like `env -s`](https://github.com/version-fox/vfox/pull/847) | ✅ Merged |
@@ -52,7 +54,6 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 | [**eugenioenko/ttt**](https://github.com/eugenioenko/ttt) <sub>Go · TUI editor</sub> | [Stop in-file Find after 9,999 matches](https://github.com/eugenioenko/ttt/pull/1869) | ✅ Merged |
 | [**podman-container-tools/podman**](https://github.com/podman-container-tools/podman) <sub>Go · 33k★</sub> | [`quadlet install` connects to systemd only when reloading](https://github.com/podman-container-tools/podman/pull/30443) | 🔄 In review |
 | [**kubevela/kubevela**](https://github.com/kubevela/kubevela) <sub>CNCF · Helm</sub> | [Let the template-reader role read ConfigTemplates](https://github.com/kubevela/kubevela/pull/7863) | 🔄 In review |
-| [**dolthub/go-mysql-server**](https://github.com/dolthub/go-mysql-server) <sub>Go · Dolt's SQL engine</sub> | [Implement `PERIOD_ADD` and `PERIOD_DIFF`](https://github.com/dolthub/go-mysql-server/pull/4294) | 🔄 In review |
 | [**apache/datafusion-comet**](https://github.com/apache/datafusion-comet) <sub>Apache · docs</sub> | [Add a Java Version Support section to the versioning policy](https://github.com/apache/datafusion-comet/pull/7823) | 🔄 In review |
 | [**uptrace/bun**](https://github.com/uptrace/bun) <sub>Go · docs</sub> | [GoDoc comments for the `CREATE INDEX` query API](https://github.com/uptrace/bun/pull/1490) | 🔄 In review |
 | [**uptrace/bun**](https://github.com/uptrace/bun) <sub>Go</sub> | [Raise the minimum Go version to 1.25](https://github.com/uptrace/bun/pull/1486) | 🔄 Queued |
