@@ -21,6 +21,8 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
   <a href="https://github.com/search?q=author%3AbackendArchitect+is%3Apr+%28org%3Aopenchoreo+OR+org%3Aopenriti-platform%29&type=pullrequests" title="openchoreo (CNCF Sandbox) · 3 merged"><img src="https://github.com/openchoreo.png?size=80" width="44" height="44" alt="openchoreo" /></a>&nbsp;
   <a href="https://github.com/apache/datafusion-comet/pulls?q=is%3Apr+author%3AbackendArchitect" title="Apache DataFusion Comet · 1 in review"><img src="https://github.com/apache.png?size=80" width="44" height="44" alt="Apache DataFusion Comet" /></a>&nbsp;
   <a href="https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+author%3AbackendArchitect" title="podman · 1 in review"><img src="https://github.com/podman-container-tools.png?size=80" width="44" height="44" alt="podman" /></a>&nbsp;
+  <a href="https://github.com/googleapis/mcp-toolbox/pulls?q=is%3Apr+author%3AbackendArchitect" title="MCP Toolbox for Databases (Google) · 1 in review"><img src="https://github.com/googleapis.png?size=80" width="44" height="44" alt="MCP Toolbox for Databases" /></a>&nbsp;
+  <a href="https://github.com/swaggo/swag/pulls?q=is%3Apr+author%3AbackendArchitect" title="swag · 1 in review"><img src="https://github.com/swaggo.png?size=80" width="44" height="44" alt="swag" /></a>&nbsp;
   <a href="https://github.com/leptos-rs/leptos/pulls?q=is%3Apr+author%3AbackendArchitect" title="leptos · 1 merged"><img src="https://github.com/leptos-rs.png?size=80" width="44" height="44" alt="leptos" /></a>&nbsp;
   <a href="https://github.com/parallaxsecond/rust-cryptoki/pulls?q=is%3Apr+author%3AbackendArchitect" title="rust-cryptoki (PKCS#11) · 2 merged"><img src="https://github.com/parallaxsecond.png?size=80" width="44" height="44" alt="rust-cryptoki" /></a>&nbsp;
   <a href="https://github.com/tinygo-org/tinygo/pulls?q=is%3Apr+author%3AbackendArchitect" title="tinygo · 1 merged"><img src="https://github.com/tinygo-org.png?size=80" width="44" height="44" alt="tinygo" /></a>&nbsp;
@@ -31,7 +33,7 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 </p>
 
 <details>
-<summary><b>17 merged · 5 in review</b> across 13 projects, including kubevela, oras, curvine and openchoreo (CNCF), Apache DataFusion Comet, Podman and Leptos. Click for details.</summary>
+<summary><b>17 merged · 7 in review</b> across 15 projects, including kubevela, oras, curvine and openchoreo (CNCF), Apache DataFusion Comet, Podman and Leptos. Click for details.</summary>
 
 | Project | What I did | Status |
 |---|---|---|
@@ -53,6 +55,8 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 | [**vimeo/psalm**](https://github.com/vimeo/psalm) <sub>PHP</sub> | [Check callback parameters of `array_walk()` / `array_walk_recursive()`](https://github.com/vimeo/psalm/pull/15167) | ✅ Merged |
 | [**eugenioenko/ttt**](https://github.com/eugenioenko/ttt) <sub>Go · TUI editor</sub> | [Stop in-file Find after 9,999 matches](https://github.com/eugenioenko/ttt/pull/1869) | ✅ Merged |
 | [**podman-container-tools/podman**](https://github.com/podman-container-tools/podman) <sub>Go · 33k★</sub> | [`quadlet install` connects to systemd only when reloading](https://github.com/podman-container-tools/podman/pull/30443) | 🔄 In review |
+| [**googleapis/mcp-toolbox**](https://github.com/googleapis/mcp-toolbox) <sub>Go · 17k★</sub> | [Add a `--shutdown-timeout` flag for the graceful shutdown deadline](https://github.com/googleapis/mcp-toolbox/pull/4796) | 🔄 In review |
+| [**swaggo/swag**](https://github.com/swaggo/swag) <sub>Go · 13k★</sub> | [OpenAPI 3.1: no `@Accept`-only `requestBody` on GET, HEAD and DELETE](https://github.com/swaggo/swag/pull/2245) | 🔄 In review |
 | [**kubevela/kubevela**](https://github.com/kubevela/kubevela) <sub>CNCF · Helm</sub> | [Let the template-reader role read ConfigTemplates](https://github.com/kubevela/kubevela/pull/7863) | 🔄 In review |
 | [**apache/datafusion-comet**](https://github.com/apache/datafusion-comet) <sub>Apache · docs</sub> | [Add a Java Version Support section to the versioning policy](https://github.com/apache/datafusion-comet/pull/7823) | 🔄 In review |
 | [**uptrace/bun**](https://github.com/uptrace/bun) <sub>Go · docs</sub> | [GoDoc comments for the `CREATE INDEX` query API](https://github.com/uptrace/bun/pull/1490) | 🔄 In review |
