@@ -20,7 +20,9 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
   <a href="https://github.com/CurvineIO/curvine/pulls?q=is%3Apr+author%3AbackendArchitect" title="curvine (CNCF Sandbox) · 2 merged"><img src="https://github.com/CurvineIO.png?size=80" width="44" height="44" alt="curvine" /></a>&nbsp;
   <a href="https://github.com/search?q=author%3AbackendArchitect+is%3Apr+%28org%3Aopenchoreo+OR+org%3Aopenriti-platform%29&type=pullrequests" title="openchoreo (CNCF Sandbox) · 3 merged"><img src="https://github.com/openchoreo.png?size=80" width="44" height="44" alt="openchoreo" /></a>&nbsp;
   <a href="https://github.com/apache/datafusion-comet/pulls?q=is%3Apr+author%3AbackendArchitect" title="Apache DataFusion Comet · 1 in review"><img src="https://github.com/apache.png?size=80" width="44" height="44" alt="Apache DataFusion Comet" /></a>&nbsp;
-  <a href="https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+author%3AbackendArchitect" title="podman · 1 in review"><img src="https://github.com/podman-container-tools.png?size=80" width="44" height="44" alt="podman" /></a>&nbsp;
+  <a href="https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+author%3AbackendArchitect" title="podman · 1 merged"><img src="https://github.com/podman-container-tools.png?size=80" width="44" height="44" alt="podman" /></a>&nbsp;
+  <a href="https://github.com/linuxkit/linuxkit/pulls?q=is%3Apr+author%3AbackendArchitect" title="linuxkit · 1 merged"><img src="https://github.com/linuxkit.png?size=80" width="44" height="44" alt="linuxkit" /></a>&nbsp;
+  <a href="https://github.com/github/docs/pulls?q=is%3Apr+author%3AbackendArchitect" title="GitHub Docs · 1 merged"><img src="https://github.com/github.png?size=80" width="44" height="44" alt="GitHub Docs" /></a>&nbsp;
   <a href="https://github.com/googleapis/mcp-toolbox/pulls?q=is%3Apr+author%3AbackendArchitect" title="MCP Toolbox for Databases (Google) · 1 in review"><img src="https://github.com/googleapis.png?size=80" width="44" height="44" alt="MCP Toolbox for Databases" /></a>&nbsp;
   <a href="https://github.com/swaggo/swag/pulls?q=is%3Apr+author%3AbackendArchitect" title="swag · 1 in review"><img src="https://github.com/swaggo.png?size=80" width="44" height="44" alt="swag" /></a>&nbsp;
   <a href="https://github.com/leptos-rs/leptos/pulls?q=is%3Apr+author%3AbackendArchitect" title="leptos · 1 merged"><img src="https://github.com/leptos-rs.png?size=80" width="44" height="44" alt="leptos" /></a>&nbsp;
@@ -33,7 +35,7 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 </p>
 
 <details>
-<summary><b>17 merged · 7 in review</b> across 15 projects, including kubevela, oras, curvine and openchoreo (CNCF), Apache DataFusion Comet, Podman and Leptos. Click for details.</summary>
+<summary><b>20 merged · 6 in review</b> across 17 projects, including kubevela, oras, curvine and openchoreo (CNCF), Podman, LinuxKit, GitHub Docs and Leptos. Click for details.</summary>
 
 | Project | What I did | Status |
 |---|---|---|
@@ -44,6 +46,9 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 | [**OpenChoreo docs**](https://github.com/openriti-platform/website) <sub>CNCF Sandbox · docs</sub> | [Document that trait instance names must be DNS labels](https://github.com/openriti-platform/website/pull/1022) | ✅ Merged |
 | [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>CNCF Sandbox · Go</sub> | [Unit tests for the Kubernetes CSI driver config](https://github.com/CurvineIO/curvine/pull/2613) | ✅ Merged |
 | [**CurvineIO/curvine**](https://github.com/CurvineIO/curvine) <sub>CNCF Sandbox · Rust</sub> | [Pin `format_size` / `format_epoch_ms_local` boundaries in the CLI](https://github.com/CurvineIO/curvine/pull/2615) | ✅ Merged |
+| [**podman-container-tools/podman**](https://github.com/podman-container-tools/podman) <sub>Go · 33k★</sub> | [`quadlet install` connects to systemd only when reloading](https://github.com/podman-container-tools/podman/pull/30443) | ✅ Merged |
+| [**linuxkit/linuxkit**](https://github.com/linuxkit/linuxkit) <sub>Go · 8.7k★</sub> | [Add `--arch` to `linuxkit push aws` so AMIs can be registered as arm64 (Graviton)](https://github.com/linuxkit/linuxkit/pull/4256) | ✅ Merged |
+| [**github/docs**](https://github.com/github/docs) <sub>docs · 21k★</sub> | [Remove Copilot code review from the SKU-level budget examples](https://github.com/github/docs/pull/47312) | ✅ Merged |
 | [**leptos-rs/leptos**](https://github.com/leptos-rs/leptos) <sub>Rust · 21k★</sub> | [Track ancestor writes in the stores' `iter_unkeyed`](https://github.com/leptos-rs/leptos/pull/5056) | ✅ Merged |
 | [**parallaxsecond/rust-cryptoki**](https://github.com/parallaxsecond/rust-cryptoki) <sub>Rust · PKCS#11</sub> | [Derive `Hash` for `MechanismType`](https://github.com/parallaxsecond/rust-cryptoki/pull/391) | ✅ Merged |
 | [**parallaxsecond/rust-cryptoki**](https://github.com/parallaxsecond/rust-cryptoki) <sub>Rust · docs</sub> | [Short `Session` links in the `MechanismInfo` docs](https://github.com/parallaxsecond/rust-cryptoki/pull/390) | ✅ Merged |
@@ -54,7 +59,6 @@ When I'm not shipping, I'm contributing to open source or tinkering on Arch Linu
 | [**vimeo/psalm**](https://github.com/vimeo/psalm) <sub>PHP</sub> | [Read the arguments of named function calls by parameter name](https://github.com/vimeo/psalm/pull/15240) | ✅ Merged |
 | [**vimeo/psalm**](https://github.com/vimeo/psalm) <sub>PHP</sub> | [Check callback parameters of `array_walk()` / `array_walk_recursive()`](https://github.com/vimeo/psalm/pull/15167) | ✅ Merged |
 | [**eugenioenko/ttt**](https://github.com/eugenioenko/ttt) <sub>Go · TUI editor</sub> | [Stop in-file Find after 9,999 matches](https://github.com/eugenioenko/ttt/pull/1869) | ✅ Merged |
-| [**podman-container-tools/podman**](https://github.com/podman-container-tools/podman) <sub>Go · 33k★</sub> | [`quadlet install` connects to systemd only when reloading](https://github.com/podman-container-tools/podman/pull/30443) | 🔄 In review |
 | [**googleapis/mcp-toolbox**](https://github.com/googleapis/mcp-toolbox) <sub>Go · 17k★</sub> | [Add a `--shutdown-timeout` flag for the graceful shutdown deadline](https://github.com/googleapis/mcp-toolbox/pull/4796) | 🔄 In review |
 | [**swaggo/swag**](https://github.com/swaggo/swag) <sub>Go · 13k★</sub> | [OpenAPI 3.1: no `@Accept`-only `requestBody` on GET, HEAD and DELETE](https://github.com/swaggo/swag/pull/2245) | 🔄 In review |
 | [**kubevela/kubevela**](https://github.com/kubevela/kubevela) <sub>CNCF · Helm</sub> | [Let the template-reader role read ConfigTemplates](https://github.com/kubevela/kubevela/pull/7863) | 🔄 In review |
